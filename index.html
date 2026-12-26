@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>L.E.T — សាលារៀនអនឡាញ | ថ្នាក់ធម្មតា &amp; ត្រៀមបាក់ឌុប</title>
+  <meta
+    name="description"
+    content="សាលារៀនអនឡាញ L.E.T — រៀនលេងៗ ចេះមែនទែន។ ធ្វើតេស្តសម្រាប់ថ្នាក់ធម្មតា ចុះឈ្មោះថ្នាក់ត្រៀមបាក់ឌុប (ទី ១២) ឬទាក់ទងមក Telegram @LET0007។"
+  />
+  <meta property="og:title" content="L.E.T Online English School" />
+  <meta
+    property="og:description"
+    content="រៀនលេងៗ ចេះមែនទែន • ថ្នាក់ធម្មតា និងថ្នាក់ត្រៀមបាក់ឌុប (ទី ១២)។"
+  />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-bg" aria-hidden="true"></div>
+
+  <div class="shell">
+    <!-- Top Language Toggle -->
+    <div class="top-bar">
+      <div class="lang-switch" role="group" aria-label="Language switcher">
+        <button type="button" class="lang-btn is-active" id="lang-km" data-lang="km" aria-pressed="true">ខ្មែរ</button>
+        <button type="button" class="lang-btn" id="lang-en" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+
+    <main id="main-content">
+      <!-- 1. School Logo -->
+      <header class="school-header" id="logo">
+        <div class="logo-emblem">
+          <img
+            src="assets/logo-cropped.png"
+            alt="L.E.T Online English School logo"
+            width="386"
+            height="386"
+          />
+        </div>
+
+        <h1 class="school-name" data-i18n="school_name">សាលារៀនអនឡាញ L.E.T</h1>
+        <p class="school-tagline" data-i18n="school_tagline">
+          រៀនលេងៗ ចេះមែនទែន • ចំណាយពេលតិច ចំណេញច្រើន
+        </p>
+      </header>
+
+      <!-- 2. About L.E.T -->
+      <section class="info-band" id="about" aria-labelledby="info-heading">
+        <div class="info-top">
+          <span class="info-badge" data-i18n="info_badge">អំពី L.E.T</span>
+          <h2 class="sr-only" id="info-heading" data-i18n="info_heading">អំពី L.E.T</h2>
+          <p class="info-intro" data-i18n="info_intro">
+            ចាប់ផ្ដើមដំណើរការតាំងពីឆ្នាំ ២០២៤ រហូតដល់បច្ចុប្បន្ន។ យើងបានធ្វើការជាមួយសិស្សសរុបជាង ៥០០ នាក់។
+          </p>
+          <p class="info-summary" data-i18n-html="info_summary">
+            <span class="info-arrow" aria-hidden="true">→</span> L.E.T. បាននឹងកំពុងជួយសិស្ស អភិវឌ្ឍន៍សមត្ថភាព និងទំនុកចិត្តក្នុងការប្រើប្រាស់ភាសាអង់គ្លេស របស់ពួកគេ ជាពិសេសក្នុងការនិយាយ វេយ្យាករណ៍ និងការបង្កើតប្រយោគ។ បន្ថែមពីនេះទៅទៀត សាលាអនឡាញរបស់យើង បានក្លាយខ្លួនទៅជាកន្លែងដ៏កក់ក្ដៅមួយដែលសិស្សអាចសិក្សាផង និងបង្កើតអនុស្សាវរីយ៍ល្អៗជាមួយមិត្តរួមថ្នាក់ និង លោកគ្រូអ្នកគ្រូផង។
+          </p>
+        </div>
+
+        <dl class="metrics-strip">
+          <div class="metric">
+            <dd>2024</dd>
+            <dt data-i18n="metric_since">ដំណើរការតាំងពី</dt>
+          </div>
+          <div class="metric">
+            <dd>500+</dd>
+            <dt data-i18n="metric_students">សិស្សបានសិក្សា</dt>
+          </div>
+          <div class="metric">
+            <dd data-i18n="metric_class_val">12 នាក់</dd>
+            <dt data-i18n="metric_class">ល្មមសួរល្មមឆ្លើយ</dt>
+          </div>
+        </dl>
+
+        <ul class="highlight-list">
+          <li data-i18n="hl_1">គ្រូមានវិជ្ជាជីវៈ និងប្រើប្រាស់បច្ចេកវិទ្យាក្នុងថ្នាក់</li>
+          <li data-i18n="hl_2">អនុវត្តនិយាយពិតៗ រហូតហ៊ានប្រើដល់ក្រៅថ្នាក់</li>
+        </ul>
+      </section>
+
+      <!-- 3. Student Experience Video Section -->
+      <section class="video-section" id="stories" aria-labelledby="video-heading">
+        <div class="video-card">
+          <div class="video-header">
+            <span class="video-badge" data-i18n="video_badge">វីដេអូសិស្សពិតៗ</span>
+            <h2 class="video-heading" id="video-heading" data-i18n="video_heading">
+              មកស្ដាប់ពីបទពិសោធនិ៍សិក្សារបស់សិស្សដែលរៀនជាមួយ L.E.T.
+            </h2>
+          </div>
+
+          <a
+            class="video-cover-link"
+            id="video-cover-trigger"
+            href="https://www.youtube.com/watch?v=h36l0DiL9zw"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="មកស្ដាប់ពីបទពិសោធនិ៍សិក្សារបស់សិស្សដែលរៀនជាមួយ L.E.T."
+          >
+            <img
+              class="video-cover-img"
+              src="assets/video-cover.jpg"
+              alt="គម្របវីដេអូបទពិសោធន៍សិស្សដែលរៀនជាមួយ L.E.T."
+              width="1280"
+              height="720"
+            />
+            <div class="video-play-scrim" aria-hidden="true">
+              <span class="video-play-badge">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M8 5.14v13.72a1 1 0 0 0 1.52.85l11-6.86a1 1 0 0 0 0-1.7l-11-6.86A1 1 0 0 0 8 5.14z"/>
+                </svg>
+                <span>YouTube</span>
+              </span>
+            </div>
+          </a>
+
+          <div class="video-action">
+            <a
+              class="btn btn-gold video-btn"
+              id="btn-watch-video"
+              href="https://www.youtube.com/watch?v=h36l0DiL9zw"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg class="btn-play-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M8 5.14v13.72a1 1 0 0 0 1.52.85l11-6.86a1 1 0 0 0 0-1.7l-11-6.86A1 1 0 0 0 8 5.14z"/>
+              </svg>
+              <span data-i18n="video_cta">ចុចទីនេះ ដើម្បីមើលវិឌីអូពេញ</span>
+              <svg class="btn-arrow" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M4.17 10h11.66M10.83 5l5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. The Three Options -->
+      <section class="options-section" id="options" aria-labelledby="options-heading">
+        <div class="options-header">
+          <h2 class="options-heading" id="options-heading" data-i18n="options_heading">
+            ជ្រើសរើសជំហានបន្ទាប់របស់អ្នក
+          </h2>
+        </div>
+
+        <div class="options-grid">
+          <!-- Option 1: Normal Course Test -->
+          <article class="option-card" id="option-normal">
+            <div class="option-top">
+              <span class="option-num">01</span>
+              <span class="option-chip" data-i18n="opt1_chip">ធ្វើតេស្តវាស់កម្រិត</span>
+            </div>
+
+            <h3 class="option-title" data-i18n="opt1_title">តេស្តថ្នាក់ធម្មតា</h3>
+            <p class="option-desc" data-i18n="opt1_desc">
+              សម្រាប់សិស្ស និស្សិត និងអ្នកធ្វើការ ដែលចង់ពង្រឹងការនិយាយ វេយ្យាករណ៍ និងការបង្កើតប្រយោគ។
+            </p>
+
+            <ul class="option-points">
+              <li data-i18n="opt1_p1">រយៈពេលធ្វើតេស្ត៖ ១៥–៣០ នាទី</li>
+              <li data-i18n="opt1_p2">រៀនគ្នា ១២ នាក់ ល្មមសួរល្មមឆ្លើយ</li>
+              <li data-i18n="opt1_p3">ល្អសម្រាប់សាកលវិទ្យាល័យ ការងារ &amp; និយាយ</li>
+            </ul>
+
+            <a
+              class="btn btn-navy option-btn"
+              id="btn-normal-test"
+              href="https://forms.gle/ajtBrqW7xrMNz1Mx9"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span data-i18n="opt1_cta">ធ្វើតេស្តថ្នាក់ធម្មតា</span>
+              <svg class="btn-arrow" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M4.17 10h11.66M10.83 5l5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </article>
+
+          <!-- Option 2: Bac II (បាក់ឌុប) Enrolment -->
+          <article class="option-card option-card-featured" id="option-bacii">
+            <div class="option-top">
+              <span class="option-num option-num-gold">02</span>
+              <span class="option-chip option-chip-gold" data-i18n="opt2_chip">បាក់ឌុប • ថ្នាក់ទី ១២</span>
+            </div>
+
+            <h3 class="option-title" data-i18n="opt2_title">ចុះឈ្មោះថ្នាក់ត្រៀមបាក់ឌុប</h3>
+            <p class="option-desc" data-i18n="opt2_desc">
+              រៀនវៃឆ្លាតដូចសិស្សនិទ្ទេស A — វគ្គសិក្សា ១៨ ម៉ោង (៨:៣០–៩:៣០ ល្ងាច)។
+            </p>
+
+            <ul class="option-points">
+              <li data-i18n="opt2_p1">គន្លឹះធ្វើលំហាត់ &amp; វិធីទាយចម្លើយដែលត្រូវ</li>
+              <li data-i18n="opt2_p2">Grammar, ពាក្យថ្មី និង Writing</li>
+              <li data-i18n="opt2_p3">មានតេស្តសាកល្បង &amp; ស្គាល់ទម្រង់ប្រឡង</li>
+            </ul>
+
+            <p class="option-note" data-i18n="opt2_note">
+              * ទម្រង់ចុះឈ្មោះសិក្សាបង់ប្រាក់
+            </p>
+
+            <a
+              class="btn btn-gold option-btn"
+              id="btn-bacii-enroll"
+              href="https://forms.gle/sP2GnCuEVuMJWBLP8"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span data-i18n="opt2_cta">ចុះឈ្មោះថ្នាក់បាក់ឌុប</span>
+              <svg class="btn-arrow" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M4.17 10h11.66M10.83 5l5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </article>
+
+          <!-- Option 3: Contact Our Telegram -->
+          <article class="option-card" id="option-telegram">
+            <div class="option-top">
+              <span class="option-num">03</span>
+              <span class="option-chip" data-i18n="opt3_chip">សាកសួរព័ត៌មាន</span>
+            </div>
+
+            <h3 class="option-title" data-i18n="opt3_title">ទាក់ទងមក Telegram</h3>
+            <p class="option-desc" data-i18n="opt3_desc">
+              ចង់សួរអំពីកាលវិភាគ តម្លៃសិក្សា ឬព័ត៌មានបន្ថែម? ស្កេន QR ឬឆាតមកយើងផ្ទាល់។
+            </p>
+
+            <div class="qr-wrap">
+              <img
+                src="assets/telegram-qr.svg"
+                alt="Telegram QR code for @LET0007"
+                width="148"
+                height="148"
+              />
+            </div>
+
+            <div class="tg-meta">
+              <a
+                class="tg-handle"
+                href="https://t.me/LET0007"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                @LET0007
+              </a>
+              <div class="phone-row">
+                <span class="phone-num">010 752 678</span>
+                <button type="button" class="copy-btn" id="copy-phone-btn" data-i18n="copy_btn">
+                  ចម្លង
+                </button>
+              </div>
+            </div>
+
+            <a
+              class="btn btn-navy option-btn"
+              id="btn-open-telegram"
+              href="https://t.me/LET0007"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span data-i18n="opt3_cta">ឆាតមក Telegram</span>
+              <svg class="btn-arrow" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M4.17 10h11.66M10.83 5l5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <!-- Minimal Footer -->
+    <footer class="site-footer">
+      <p data-i18n="footer_copy">© 2024–2026 សាលារៀនអនឡាញ L.E.T • រៀនលេងៗ ចេះមែនទែន</p>
+      <p class="footer-channels">
+        <span>Facebook</span> · <span>TikTok</span> ·
+        <a href="https://www.youtube.com/watch?v=h36l0DiL9zw" target="_blank" rel="noopener noreferrer">YouTube</a> ·
+        <span>Instagram</span> ·
+        <a href="https://t.me/LET0007" target="_blank" rel="noopener noreferrer">Telegram</a>
+      </p>
+    </footer>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
